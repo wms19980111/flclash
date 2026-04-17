@@ -1,0 +1,570 @@
+port: 0
+socks-port: 0
+redir-port: 0
+tproxy-port: 0
+mixed-port: 7890
+ss-config: ""
+vmess-config: ""
+inbound-tfo: false
+inbound-mptcp: false
+authentication: []
+skip-auth-prefixes: null
+lan-allowed-ips:
+  - "0.0.0.0/0"
+  - "::/0"
+lan-disallowed-ips: null
+allow-lan: false
+bind-address: "*"
+mode: "global"
+unified-delay: true
+log-level: "error"
+ipv6: false
+external-controller: ""
+external-controller-pipe: ""
+external-controller-unix: ""
+external-controller-tls: ""
+external-controller-cors:
+  allow-origins:
+    - "*"
+  allow-private-network: true
+external-ui: ""
+external-ui-url: ""
+external-ui-name: ""
+external-doh-server: ""
+secret: ""
+interface-name: ""
+routing-mark: 0
+tunnels: null
+geo-auto-update: false
+geo-update-interval: 24
+geodata-mode: false
+geodata-loader: "memconservative"
+geosite-matcher: ""
+tcp-concurrent: true
+find-process-mode: "always"
+global-client-fingerprint: "chrome"
+global-ua: "FlClash/v0.8.92 clash-verge Platform/windows"
+etag-support: true
+keep-alive-idle: 0
+keep-alive-interval: 30
+disable-keep-alive: false
+proxy-providers: null
+rule-providers: null
+proxies:
+  - name: "请合法合规使用，请注意提防网络诈骗"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "black-fire-f9ea.microsoftb1.workers.dev"
+      path: "/?ed=2560"
+  - name: "如果访问不了网页请删除浏览器VPN插件"
+    network: "ws"
+    port: 8443
+    server: "myanmar.visa.com"
+    servername: "jd.1998.xx.kg"
+    tls: true
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "jd.1998.xx.kg"
+      path: "/?ed=2560"
+  - name: "不要使用校园网络公司网络否则提示链接错误无法使用"
+    network: "ws"
+    port: 2053
+    server: "www.visa.com.tw"
+    servername: "jd.1998.xx.kg"
+    tls: true
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "jd.1998.xx.kg"
+      path: "/?ed=2560"
+  - name: "不要使用ipv6网络否则提示链接错误无法使用"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "black-fire-f9ea.microsoftb1.workers.dev"
+      path: "/?ed=2560"
+  - name: "如果大量节点挂掉了，请使用站点的新配置重新配置即可"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "black-fire-f9ea.microsoftb1.workers.dev"
+      path: "/?ed=2560"
+  - name: "如果访问网页显示错误，请多换几个IP尝试"
+    network: "ws"
+    port: 80
+    server: "www.visa.com"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "broken-snowflake-9b5a.microsoft-fbf.workers.dev"
+      path: "/?ed=2560"
+  - name: "荷兰"
+    network: "ws"
+    password: "trojan"
+    port: 8444
+    server: "152.53.200.167"
+    skip-cert-verify: false
+    sni: "jflsjlaf.pages.dev"
+    type: "trojan"
+    udp: true
+    ws-opts:
+      headers:
+        Host: "jflsjlaf.pages.dev"
+      path: "/"
+  - name: "荷兰2"
+    network: "ws"
+    password: "trojan"
+    port: 8444
+    server: "152.53.200.98"
+    skip-cert-verify: false
+    sni: "jflsjlaf.pages.dev"
+    type: "trojan"
+    udp: true
+    ws-opts:
+      headers:
+        Host: "jflsjlaf.pages.dev"
+      path: "/"
+  - alterId: 0
+    cipher: "auto"
+    name: "美国（访问AI专用）"
+    port: 180
+    server: "82.198.246.97"
+    skip-cert-verify: true
+    tls: false
+    type: "vmess"
+    udp: true
+    uuid: "d13fc2f5-3e05-4795-81eb-44143a09e552"
+  - name: "意大利"
+    network: "ws"
+    port: 7443
+    server: "222.167.202.14"
+    servername: "2026.hhhhh.eu.org"
+    skip-cert-verify: false
+    tls: true
+    type: "vless"
+    udp: true
+    uuid: "06ef598c-1555-4887-b3f9-08214a2f6792"
+    ws-opts:
+      headers:
+        Host: "2026.hhhhh.eu.org"
+      path: "/222.167.202.14:7443"
+  - client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    name: "韩国1"
+    port: 19001
+    reality-opts:
+      public-key: "UtL7E0Gmxj3X5JdcPAutpTRKo7K2hugkR0vwk2XroUM"
+    server: "krp01.jumperservice.com"
+    servername: "addons.mozilla.org"
+    skip-cert-verify: false
+    tls: true
+    type: "vless"
+    udp: true
+    uuid: "455fc271-3ee2-493b-8c75-9324b4851e2f"
+  - name: "拉脱维亚"
+    network: "ws"
+    port: 443
+    server: "31.128.32.98"
+    servername: "sni.111000.v6.navy"
+    skip-cert-verify: false
+    tls: true
+    type: "vless"
+    udp: true
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    ws-opts:
+      headers:
+        Host: "sni.111000.v6.navy"
+      path: "/?ed=2560"
+  - name: "荷兰5"
+    network: "ws"
+    port: 2053
+    server: "185.243.112.61"
+    servername: "sni.111000.v6.navy"
+    skip-cert-verify: false
+    tls: true
+    type: "vless"
+    udp: true
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    ws-opts:
+      headers:
+        Host: "sni.111000.v6.navy"
+      path: "/?ed=2560"
+  - name: "荷兰6"
+    password: "strong-secret-pass-777"
+    port: 4443
+    server: "94.131.105.125"
+    skip-cert-verify: true
+    sni: "94.131.105.125"
+    type: "trojan"
+    udp: true
+  - cipher: "none"
+    name: "香港"
+    password: "3e96ef7d-8637-42c2-ac73-75182196e755"
+    plugin: "v2ray-plugin"
+    plugin-opts:
+      host: "mfvpn.fuchen.indevs.in"
+      mode: "websocket"
+      mux: false
+      path: "/3e96ef7d-8637-42c2-ac73-75182196e755/?ed=2560"
+      tls: true
+    port: 443
+    server: "store.ubi.com"
+    type: "ss"
+    udp: true
+  - name: "美国（访问AI专用3）"
+    network: "ws"
+    port: 443
+    server: "135.84.74.155"
+    servername: "sni.111000.v6.navy"
+    skip-cert-verify: false
+    tls: true
+    type: "vless"
+    udp: true
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    ws-opts:
+      headers:
+        Host: "sni.111000.v6.navy"
+      path: "/"
+  - name: "韩国2"
+    password: ""
+    port: 1090
+    server: "121.169.46.116"
+    type: "socks5"
+    username: "T2clM0QlM0Q6"
+  - name: "美国"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "patient-bonus-291a.microsofta1-363.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国2"
+    network: "ws"
+    port: 8080
+    server: "cis.visa.com"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "falling-base-17e9.microsoft3-a8e.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国3"
+    network: "ws"
+    port: 80
+    server: "www.visa.com"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "blue-wave-0984.microsoft5-b4f.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国4"
+    network: "ws"
+    port: 8880
+    server: "africa.visa.com"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "restless-glitter-4743.microsofta1.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国5"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "broken-unit-1624.microsofta5.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国6"
+    network: "ws"
+    port: 2082
+    server: "www.visaeurope.at"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "dark-unit-79f4.microsofta3.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国7"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "black-fire-f9ea.microsoftb1.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国8"
+    network: "ws"
+    port: 2095
+    server: "qa.visamiddleeast.com"
+    servername: "patient-snow-303e.microsoftb2.workers.dev"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "patient-snow-303e.microsoftb2.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国9"
+    network: "ws"
+    port: 8443
+    server: "myanmar.visa.com"
+    servername: "jd.1998.xx.kg"
+    tls: true
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "jd.1998.xx.kg"
+      path: "/?ed=2560"
+  - name: "美国10"
+    network: "ws"
+    port: 80
+    server: "www.visa.com"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "broken-snowflake-9b5a.microsoft-fbf.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国备用1"
+    network: "ws"
+    port: 2082
+    server: "www.visaeurope.at"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "royal-smoke-fe8c.microsoftb3.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国备用2"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "red-feather-5745.microsofta3-e09.workers.dev"
+      path: "/?ed=2560"
+  - name: "美国备用3"
+    network: "ws"
+    port: 2086
+    server: "www.visa.com.mt"
+    tls: false
+    type: "vless"
+    udp: false
+    uuid: "9d92b2d4-f282-4c78-98f0-9b64677d40dd"
+    ws-opts:
+      headers:
+        Host: "patient-bonus-291a.microsofta1-363.workers.dev"
+      path: "/?ed=2560"
+proxy-groups:
+  - name: "🌍选择代理"
+    proxies:
+      - "DIRECT"
+      - "请合法合规使用，请注意提防网络诈骗"
+      - "如果访问不了网页请删除浏览器VPN插件"
+      - "不要使用校园网络公司网络否则提示链接错误无法使用"
+      - "不要使用ipv6网络否则提示链接错误无法使用"
+      - "如果大量节点挂掉了，请使用站点的新配置重新配置即可"
+      - "如果访问网页显示错误，请多换几个IP尝试"
+      - "荷兰"
+      - "荷兰2"
+      - "美国（访问AI专用）"
+      - "意大利"
+      - "韩国1"
+      - "拉脱维亚"
+      - "荷兰5"
+      - "荷兰6"
+      - "香港"
+      - "美国（访问AI专用3）"
+      - "韩国2"
+      - "美国"
+      - "美国2"
+      - "美国3"
+      - "美国4"
+      - "美国5"
+      - "美国6"
+      - "美国7"
+      - "美国8"
+      - "美国9"
+      - "美国10"
+      - "美国备用1"
+      - "美国备用2"
+      - "美国备用3"
+    type: "select"
+sub-rules: null
+listeners: null
+hosts: {}
+dns:
+  enable: true
+  listen: "0.0.0.0:1053"
+  prefer-h3: false
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: false
+  ipv6: false
+  default-nameserver:
+    - "223.5.5.5"
+  enhanced-mode: "fake-ip"
+  fake-ip-range: "198.18.0.1/16"
+  fake-ip-filter:
+    - "*.lan"
+    - "localhost.ptlogin2.qq.com"
+  nameserver-policy:
+    www.baidu.com: "114.114.114.114"
+    +.internal.crop.com: "10.0.0.1"
+    geosite:cn: "https://doh.pub/dns-query"
+  nameserver:
+    - "https://doh.pub/dns-query"
+    - "https://dns.alidns.com/dns-query"
+    - "system://"
+  fallback:
+    - "tls://8.8.4.4"
+    - "tls://1.1.1.1"
+  proxy-server-nameserver:
+    - "https://doh.pub/dns-query"
+  fallback-filter:
+    geoip: true
+    geoip-code: "CN"
+    geosite:
+      - "gfw"
+    ipcidr:
+      - "240.0.0.0/4"
+    domain:
+      - "+.google.com"
+      - "+.facebook.com"
+      - "+.youtube.com"
+ntp:
+  enable: false
+  server: "time.apple.com"
+  port: 123
+  interval: 30
+  dialer-proxy: ""
+  write-to-system: false
+tun:
+  enable: true
+  device: "FlClash"
+  stack: "mixed"
+  dns-hijack:
+    - "any:53"
+  auto-route: true
+  AutoDetectInterface: true
+  inet6-address:
+    - "fdfe:dcba:9876::1/126"
+  file-descriptor: 0
+  recvmsgx: true
+  route-address: []
+tuic-server:
+  enable: false
+  listen: ""
+  token: null
+  certificate: ""
+  private-key: ""
+  max-idle-time: 15000
+  authentication-timeout: 1000
+  alpn:
+    - "h3"
+  max-udp-relay-packet-size: 1500
+iptables:
+  enable: false
+  inbound-interface: "lo"
+  bypass: []
+  dns-redirect: true
+experimental:
+  Fingerprints: null
+  QUICGoDisableGSO: false
+  QUICGoDisableECN: true
+  IP4PEnable: false
+profile:
+  store-selected: false
+  store-fake-ip: false
+geox-url:
+  mmdb: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.metadb"
+  asn: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb"
+  geoip: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat"
+  geosite: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
+sniffer:
+  enable: false
+  override-destination: true
+  sniffing: null
+  force-domain: []
+  skip-src-address: null
+  skip-dst-address: null
+  skip-domain: []
+  port-whitelist: []
+  force-dns-mapping: true
+  parse-pure-ip: true
+  sniff: {}
+tls:
+  certificate: ""
+  private-key: ""
+  client-auth-type: ""
+  client-auth-cert: ""
+  ech-key: ""
+  custom-certifactes: null
+clash-for-android:
+  append-system-dns: false
+  ui-subtitle-pattern: ""
+rules:
+  - "GEOIP,LAN,DIRECT"
+  - "GEOIP,CN,DIRECT"
+  - "MATCH,🌍选择代理"
